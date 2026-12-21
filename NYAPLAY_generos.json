@@ -2,6 +2,13 @@
   {
   "name": "TELEFE",
   "category": "PRUEBAS",
+  "url": "http://181.209.38.115:8000/play/a00p/index.m3u8",
+  "ok": true,
+  "requires_pin": false
+},
+  {
+  "name": "TELEFE",
+  "category": "PRUEBAS",
   "url": "http://181.209.37.74:8001/play/a08a/index.m3u8",
   "ok": true,
   "requires_pin": false

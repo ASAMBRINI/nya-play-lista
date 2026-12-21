@@ -1,5 +1,12 @@
 [
   {
+  "name": "Crónica",
+  "category": "PRUEBAS",
+  "url": "http://181.209.38.115:8000/play/a005/index.m3u8",
+  "ok": true,
+  "requires_pin": false
+},
+  {
   "name": "TELEFE",
   "category": "PRUEBAS",
   "url": "http://190.7.19.197:9000/play/a059/index.m3u8",
